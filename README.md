@@ -57,7 +57,6 @@ g-courrier/
 - Email : `admin@monprojet.com`
 - Mot de passe : `password`
 
-> ⚠️ Ce compte est fourni uniquement à des fins de démonstration. Dans un contexte réel, ce mot de passe devrait être changé immédiatement après la première connexion.
 
 ## 📌 Pistes d'amélioration
 
